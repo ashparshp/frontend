@@ -121,7 +121,7 @@ function App() {
           <div className="badge safe">secure</div>
           <h2>safe login</h2>
           <p>
-            uses <strong>parameterized queries</strong> ($1, $2). input is never executed as code.
+            uses <code>parameterized queries ($1, $2)</code>. user input is never executed as code.
           </p>
           
           <form onSubmit={handleSafeLogin}>
@@ -174,7 +174,7 @@ function App() {
           <div className="badge unsafe">vulnerable</div>
           <h2>unsafe login</h2>
           <p>
-            uses <strong>string interpolation</strong>. user input is directly added to the sql string.
+            uses <code>string interpolation</code>. user input is directly added to the sql string.
           </p>
           
           <form onSubmit={handleUnsafeLogin}>

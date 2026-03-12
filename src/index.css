@@ -53,30 +53,57 @@ body {
 
 .badge {
   display: inline-block;
-  font-size: 0.7rem;
+  font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  margin-bottom: 2rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--white);
+  margin-bottom: 2.5rem;
+  color: var(--white);
+  opacity: 0.8;
 }
 
-.badge.safe { color: var(--white); }
-.badge.unsafe { color: var(--gray-400); }
+.badge.unsafe {
+  opacity: 0.4;
+}
 
 h2 {
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 1rem;
-  letter-spacing: -0.02em;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.04em;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+h2::before {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 1.2em;
+  background: var(--white);
+}
+
+.card:has(.badge.unsafe) h2::before {
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .card p {
-  color: var(--gray-400);
-  font-size: 0.9rem;
-  line-height: 1.6;
-  margin-bottom: 3rem;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  margin-bottom: 4rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+code {
+  font-family: var(--font-code);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.2rem 0.4rem;
+  font-size: 0.8rem;
+  color: var(--white);
+  font-weight: 500;
 }
 
 .form-group {
